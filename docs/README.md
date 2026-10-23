@@ -33,9 +33,11 @@ Cada release leva arquivos de download — nunca código:
 
 | Arquivo | Para quê |
 |---|---|
-| `EVOLUMA.Studio_<versão>_aarch64.dmg` | primeira instalação no Mac |
-| `EVOLUMA.Studio.app.tar.gz` | o pacote que o atualizador baixa no Mac |
-| `EVOLUMA.Studio.app.tar.gz.sig` | assinatura do pacote do Mac |
+| `EVOLUMA.Studio_<versão>_aarch64.dmg` | primeira instalação no Mac com Apple Silicon (M1 em diante) |
+| `EVOLUMA.Studio_<versão>_x64.dmg` | primeira instalação no Mac com processador Intel |
+| `EVOLUMA.Studio.app.tar.gz` | o pacote que o atualizador baixa no Mac com Apple Silicon |
+| `EVOLUMA.Studio.x86_64.app.tar.gz` | o pacote que o atualizador baixa no Mac Intel |
+| `EVOLUMA.Studio.app.tar.gz.sig` | assinatura do pacote do Mac; a dos demais pacotes vai dentro do `latest.json` |
 | `EVOLUMA.Studio_<versão>_x64-setup.exe` | primeira instalação no Windows e também o que o atualizador baixa; a assinatura vai dentro do `latest.json` |
 | `latest.json` | manifesto que o aplicativo consulta |
 
