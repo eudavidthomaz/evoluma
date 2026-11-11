@@ -1,6 +1,6 @@
 <!doctype html>
 <!--
-  Formulário de inscrição no beta do EVOLUMA Studio.
+  Formulário de inscrição no beta do Luma Studio.
 
   Por que é um arquivo estático e não uma Edge Function: o domínio
   *.supabase.co devolve `text/plain` + `nosniff` para qualquer HTML, tanto em
@@ -14,8 +14,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>EVOLUMA Studio — inscrição no beta</title>
-<meta property="og:title" content="EVOLUMA Studio — beta fechado">
+<title>Luma Studio — inscrição no beta</title>
+<meta property="og:title" content="Luma Studio — beta fechado">
 <meta property="og:description" content="Edição e seleção de fotografia em lote. Inscreva-se para receber seu acesso.">
 <style>
 *{box-sizing:border-box}
@@ -42,7 +42,7 @@ button:disabled{opacity:.55;cursor:default}
 </style></head>
 <body>
 <div class="card" id="cartao">
-  <h1>EVOLUMA Studio</h1>
+  <h1>Luma Studio</h1>
   <p class="sub">Inscrição no beta fechado — edição e seleção de fotografia em lote.</p>
   <form id="form" novalidate>
     <label><span>Nome completo</span><input name="full_name" autocomplete="name" required></label>
@@ -80,7 +80,7 @@ form.addEventListener('submit', async (evento) => {
     // a diferença seria um oráculo de quem está na lista (enumeração).
     document.getElementById('cartao').innerHTML =
       '<div class="pronto"><div class="marca">✓</div><h2>Inscrição recebida</h2>' +
-      '<p>Vamos conferir seu cadastro e liberar o acesso. Você receberá um e-mail com o link para baixar o EVOLUMA e entrar.</p></div>';
+      '<p>Vamos conferir seu cadastro e liberar o acesso. Você receberá um e-mail com o link para baixar o Luma e entrar.</p></div>';
   } catch (falha) {
     msg.className = 'msg erro';
     msg.textContent = falha.message;
